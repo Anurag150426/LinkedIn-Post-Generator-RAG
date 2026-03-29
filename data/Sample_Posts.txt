@@ -1,0 +1,101 @@
+POST 1
+
+The Iron Man Suit explains AI perfectly.
+Left 👇
+You + AI → still doing the work 😅
+Right 👇
+AI Agents → doing the work for you 🤯
+
+We’re moving from:
+“I use AI” → “AI works for me”
+Tony Stark built the suit…
+We’re still learning prompts 😂
+
+hashtag#AI hashtag#AIAgents hashtag#TechHumor hashtag#MachineLearning hashtag#FutureOfWork hashtag#IronMan
+
+--------------------------
+
+POST 2
+
+I thought I was learning AI.
+Turns out I was just learning models.
+Big difference.
+3 months in, here's what actually makes AI systems work:
+Memory → so it doesn't forget you exist
+Routing → so it picks the right model for the job
+Tool Calling → so it acts, not just answers
+Error Handling → so one failure doesn't kill everything
+State Management → so step 5 remembers what step 1 did
+I had none of this in my first build.
+It worked in testing. Fell apart in production.
+Orchestration is the part nobody teaches you early enough.
+Still figuring it out — but now I know what I'm figuring out.
+That's progress.
+hashtag#AI hashtag#AIAgents hashtag#RAG hashtag#GenAI hashtag#AIEngineering hashtag#MachineLearning hashtag#LangChain
+
+-----------------
+
+POST 3
+
+So I built an “AI agent”…
+but no, it won’t write your breakup text or solve your life problems 😌
+
+It does one thing — and it sticks to it.
+Basically, it’s a RAG-based agent that only answers questions from a specific domain it’s been trained on.
+Meaning:
+- Ask something relevant → ✅ solid answer
+- Ask something random → ❌ politely refuses / stays on track
+
+No over-smart hallucinations.
+No “creative” interpretations.
+Just focused, grounded responses.
+While building this, one thing became clear:
+LLMs by themselves try to answer everything…
+RAG teaches them to say:
+“Only what I actually know.”
+What’s happening under the hood:
+
+- Custom data → converted into embeddings
+- Stored in a vector database
+- Query comes in → relevant chunks retrieved
+- LLM answers strictly based on that context
+Lowkey feels less like building AI…
+and more like teaching it discipline 😅
+
+Still learning, but this shift from “ask anything” → “answer with boundaries” is 🔥
+
+hashtag#AI hashtag#RAG hashtag#LLM hashtag#AIAgents hashtag#LearningInPublic hashtag#MachineLearning
+
+----------------------
+
+POST 4
+
+Lately, I’ve been exploring how AI is not just a buzzword anymore — it’s becoming a real productivity booster.
+From what I’ve been learning:
+→ AI wrappers are making apps faster to build and easier to use
+→ Multimodal models are evolving (text + image + video together)
+→ You can literally chat with a YouTube video or notebook now
+→ Voice assistants are becoming powerful enough to help in interview prep
+One thing that really stood out to me —
+AI is not just about “knowing models” anymore.
+It’s about how you use them.
+
+For example:
+
+- Want to research a company? AI can summarize everything in minutes
+- Preparing for interviews? Use voice-based AI to simulate real conversations
+- Building projects? Combine tools instead of starting from scratch
+
+Also explored tools like:
+
+- NotebookLM for learning from content
+- Suno for generating music
+- New video generation models (crazy stuff happening here 👀)
+
+Still learning, still experimenting…
+
+But one thing is clear:
+👉 The edge is no longer in information, it’s in execution.
+
+Curious to know —
+How are you using AI in your daily learning or work
