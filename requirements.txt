@@ -7,7 +7,6 @@ langchain>=0.3.0
 langchain-groq>=0.3.0
 langchain-community>=0.3.0
 langchain-huggingface
-langchain-text-splitter
 chromadb>=0.5.0
 sentence-transformers
 
